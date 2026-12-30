@@ -8,5 +8,6 @@ feitos por Wilkson Carneiro, estudante de Análise e Desenvolvimento de Sistemas
 - **ex002** — O Criador: imagens, favicon, emojis e entidades HTML
 - **ex003** — Níveis de títulos: hierarquia de h1 a h4
 - **ex004** — Formatação de textos: negrito/destaque e itálico/ênfase, com semântica
+- **ex007** — CSS externo pelo link: fundo, título e fonte
 
 Cada pasta tem um `index.html` que pode ser aberto direto no navegador.
